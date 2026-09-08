@@ -3,7 +3,7 @@ set -euo pipefail
 
 ################################################################################
 #                                                                              #
-# indigest_download                                                            #
+# directory_digest                                                             #
 #                                                                              #
 ################################################################################
 #                                                                              #
@@ -12,10 +12,9 @@ set -euo pipefail
 # This program summarises a directory into a single text file. It records only #
 # relative paths (relative to where this script is invoked). It includes the   #
 # contents of text files in full with truncation disabled while omitting the   #
-# contents of binary files (images etc.). It writes the output file at the     #
+# contents of binary files (images etc.). It writes the output file to the     #
 # working directory of the caller. There are optional user overrides to        #
-# exclude hidden files and directories. By default, weight file directories of #
-# HHARD are excluded by hardcoding.
+# exclude hidden files and directories.                                        #
 #                                                                              #
 # copyright (C) 2025 Will Breaden Madden, wbm@protonmail.ch                    #
 #                                                                              #
@@ -37,7 +36,7 @@ set -euo pipefail
 #                                                                              #
 ################################################################################
 
-version="2025-11-13T1506Z"
+version="2026-09-08T2010Z"
 
 # Exclude hidden files and directories (dotfiles) by default
 # (accept 1/0, yes/no, true/false AND on/off).
